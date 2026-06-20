@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BECOMING | Digital Poster Exhibition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Structural Gold Checked Grid Layer -->
+    <div class="blueprint-grid"></div>
+    
+    <!-- Rotating Gold Engineering Blueprint Circles Layer -->
+    <div class="blueprint-circles">
+        <div class="blueprint-ring ring-inner"></div>
+        <div class="blueprint-ring ring-middle"></div>
+        <div class="blueprint-ring ring-outer"></div>
+        <div class="blueprint-crosshair"></div>
+        <div class="blueprint-radial-ticks"></div>
+    </div>
+
+    <!-- Enhanced Intense Gold Follow-Cursor Interactive Glow Overlay -->
+    <div class="interactive-bg-overlay" id="interactiveBg"></div>
+    <div class="dust-container" id="dustContainer"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">BECOMING<span class="logo-dot">.</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#concept">Concept</a>
+                <a href="#music">Music</a>
+                <a href="#story">Story</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#creators">Creators</a>
+                <a href="#feedback">Feedback</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="spotlight"></div>
+        <div class="hero-container">
+            <h1 class="hero-title reveal">
+                UNDER THE PRESSURE THAT TESTED US,<br>
+                <span class="highlight">THE CAMPUS BUILT THE BEST IN US.</span>
+            </h1>
+            <p class="hero-subtitle reveal">
+                Built here. <span class="yellow-text-span">Ready everywhere.</span>
+            </p>
+
+            <div class="poster-wrapper-centered reveal">
+                <div class="construction-frame">
+                    <span class="scale-mark top-left"></span>
+                    <span class="scale-mark top-right"></span>
+                    <span class="scale-mark bottom-left"></span>
+                    <span class="scale-mark bottom-right"></span>
+                    <img src="poster.png" alt="Main Exhibition Poster" class="main-poster">
+                </div>
+            </div>
+
+            <div class="btn-center-container reveal">
+                <a href="#concept" class="btn btn-primary">
+                    Explore the Journey
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Concept Section: Clean, Balanced, and Text-Focused -->
+    <section id="concept" class="concept-section">
+        <div class="split-layout">
+            <div class="text-side">
+                <div class="section-header reveal">
+                    <h2>THE ARCHITECTURE OF CHARACTER</h2>
+                    <div class="yellow-bar-accent"></div>
+                </div>
+                <p class="concept-text reveal">
+                    This campus is not just a place of classrooms and corridors. It is a construction site of <span class="gold-highlight-inline">dreams, discipline, character, confidence, friendship, and future</span>. Every challenge becomes a brick. Every failure becomes a beam. Every lesson becomes a foundation.
+                </p>
+                
+                <div class="grid-cards">
+                    <div class="steel-card reveal"><span>DREAMS</span></div>
+                    <div class="steel-card reveal"><span>DISCIPLINE</span></div>
+                    <div class="steel-card reveal"><span>CHARACTER</span></div>
+                    <div class="steel-card reveal"><span>PURPOSE</span></div>
+                    <div class="steel-card reveal"><span>RESILIENCE</span></div>
+                    <div class="steel-card reveal"><span>VISION</span></div>
+                    <div class="steel-card reveal"><span>INTEGRITY</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="music" class="music-section">
+        <div class="container small-container">
+            <div class="section-header reveal" style="text-align: center;">
+                <h2>THEME MUSIC TRACK</h2>
+                <div class="yellow-bar-accent centermode"></div>
+            </div>
+            
+            <div class="steel-card music-box reveal">
+                <div class="audio-icon-wrapper">
+                    <div class="pulse-ring"></div>
+                    <div class="audio-vector-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="track-details">
+                    <h3>A Life's Work</h3>
+                    <p>Original Campaign Score — <span class="yellow-text-span font-semibold">Audio Engineering Experience</span></p>
+                </div>
+
+                <div class="wave-spectrum" id="waveSpectrum">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+
+                <audio id="campaignAudio" controls></audio>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="story-section">
+        <div class="engraved-panel reveal">
+            <span class="rivet tl"></span>
+            <span class="rivet tr"></span>
+            <span class="rivet bl"></span>
+            <span class="rivet br"></span>
+            
+            <div class="poem-header">
+                <h3>A Life’s Work</h3>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="poem-marquee-window" id="marqueeWindow">
+                <div class="poem-body animation-scroller" id="marqueeTrack">
+                    <p>Not all sites raise walls of stone,<br>Some build a soul to stand alone.</p>
+                    <p>Here stands a student, calm and high,<br>Shaped by dreams that touch the sky.</p>
+                    <p>Cranes lift vision, hope, and grace,<br>Purpose shines upon his face.</p>
+                    <p>Scaffolds hold his growing part,<br><span class="yellow-text-span">Teachers, friends, and a fearless heart.</span></p>
+                    <p>Attendance, stress, and sleepless nights,<br>Assignments, projects, campus fights.</p>
+                    <p>Not just burdens, not just pain,<br>They are bricks of strength and gain.</p>
+                    <p>Each late night made his courage grow,<br>Each failure taught what books don’t show.</p>
+                    <p>The degree may be the final art,<br><span class="yellow-text-span">But the real work is the student’s heart.</span></p>
+                    <p>For this campus is not just a place to learn,<br>It is where dreams are built, and lives return.</p>
+                    <p>A life’s work, strong and true,<br>Built by the campus, born anew.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <div class="section-header reveal" style="text-align: center; margin-bottom: 4rem;">
+            <h2>SHOWCASE</h2>
+            <div class="yellow-bar-accent centermode"></div>
+        </div>
+        
+        <div class="infinite-slider-container">
+            <div class="slider-track">
+                <div class="slide-card"><div class="slide-inner"><img src="images/1.jpg" alt="Media 1"></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/2.jpeg" alt="Media 2"></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/3.jpeg" alt="Media 3"></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/4.jpeg" alt="Media 4"></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/5.jpeg" alt="Media 5"></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/6.jpeg" alt="Media 6"></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/7.jpeg" alt="Media 7"></div></div>
+                <!-- Cloned slides for infinite animation loop layout consistency -->
+                <div class="slide-card"><div class="slide-inner"><img src="images/1.jpg" alt=""></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/2.jpeg" alt=""></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/3.jpeg" alt=""></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/4.jpeg" alt=""></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/5.jpeg" alt=""></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/6.jpeg" alt=""></div></div>
+                <div class="slide-card"><div class="slide-inner"><img src="images/7.jpeg" alt=""></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="creators" class="creators-section">
+        <div class="section-container">
+            <div class="section-header reveal" style="text-align: center; margin-bottom: 4rem;">
+                <h2>THE ARCHITECTURE TEAM</h2>
+                <div class="yellow-bar-accent centermode"></div>
+            </div>
+            <div class="creators-grid">
+                <div class="creator-steel-card reveal">
+                    <div class="card-header-flex">
+                        <div class="tech-id">ENG-01</div>
+                        <a href="https://www.linkedin.com/in/rohit008/" target="_blank" rel="noopener noreferrer" class="ln-profile-link" title="View LinkedIn Profile">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="ln-svg-icon"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                    <h3>ROHIT KUMAR S</h3>
+                    <p class="role">WEBSITE, poster design, story</p>
+                    <p class="desc">Directing structural layout loops, engineering responsive frames, and publishing foundational digital assets.</p>
+                </div>
+                <div class="creator-steel-card reveal">
+                    <div class="card-header-flex">
+                        <div class="tech-id">ENG-02</div>
+                        <a href="https://www.linkedin.com/in/nithin-sakthivel-980438381/" target="_blank" rel="noopener noreferrer" class="ln-profile-link" title="View LinkedIn Profile">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="ln-svg-icon"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                    <h3>NITHIN VS</h3>
+                    <p class="role">poster design, concept</p>
+                    <p class="desc">Assembling semantic visual parameters, structural vector logic mapping, and campaign identity blueprints.</p>
+                </div>
+                <div class="creator-steel-card reveal">
+                    <div class="card-header-flex">
+                        <div class="tech-id">ENG-03</div>
+                        <div class="ln-profile-placeholder" title="Profile Offline">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="ln-svg-icon"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </div>
+                    </div>
+                    <h3>SANTHOSH M</h3>
+                    <p class="role">music track</p>
+                    <p class="desc">Composing structural sound track layers, balancing resonance acoustics, and setting atmospheric sonic telemetry parameters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="feedback-section">
+        <div class="feedback-container reveal">
+            <div class="section-header" style="text-align: center; margin-bottom: 2rem;">
+                <h2>LOG FEEDBACK</h2>
+                <div class="yellow-bar-accent centermode"></div>
+            </div>
+            <form id="feedbackForm" class="minimal-form">
+                <div class="form-group">
+                    <input type="text" id="fbName" placeholder="Your Name" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="fbEmail" placeholder="Your Email Address" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="fbProfession" placeholder="Profession" required autocomplete="off">
+                </div>
+                <div class="form-group star-group">
+                    <label>Evaluation Metric:</label>
+                    <div class="star-rating">
+                        <span data-rating="5">★</span>
+                        <span data-rating="4">★</span>
+                        <span data-rating="3">★</span>
+                        <span data-rating="2">★</span>
+                        <span data-rating="1">★</span>
+                    </div>
+                    <input type="hidden" id="fbRating" value="" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="fbText" rows="4" placeholder="Transmission Remarks..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Submit Entry</button>
+            </form>
+            <div id="toastNotification" class="toast hidden">Opening mail client to complete submission...</div>
+        </div>
+        <footer class="mini-footer">
+            <p>&copy; 2026 Poster Exhibition Entry | Site Plan Code: <span class="footer-highlight-code">Build-People-v1.0</span></p>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
